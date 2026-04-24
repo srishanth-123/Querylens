@@ -1,0 +1,18 @@
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Project specific
+backend/uploaded_videos/
+backend/chroma_db/
+backend/data/
